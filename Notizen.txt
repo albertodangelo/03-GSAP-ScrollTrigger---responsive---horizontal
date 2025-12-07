@@ -1,0 +1,28 @@
+----------------------
+Horizontal scroll GSAP
+----------------------
+
+https://www.youtube.com/watch?v=_LWinkSulwU
+
+
+<----------->
+window breite 300
+<----------->
+
+
+<------------------------------------------->
+zu scrollende element - width 900
+<------------------------------------------->
+
+amountToScroll = 900 - 300 = 600px
+
+
+----------
+Um die Animation wirklich responsive gestalten zu können, müssten die Werte in einer Funktion erfasst werden
+, die im ScrollTrigger laufend aktualisiert werden 
+
+-1 im ScrollTrigger bei "end" wandelt den negativen Wert wieder in einen positiven um.
+
+ausserdem muss man in der ScrollTrigger Funktion: invalidateOnRefresh auf true setzen, dam es funktioniert.
+
+
